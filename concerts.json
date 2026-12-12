@@ -55,7 +55,8 @@
   ],
   "venue": "Hatfield Park",
   "city": "Hatfield, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2027-05-30-slam-dunk-festival-south-2027"
  },
  {
   "date": "2027-05-21",
@@ -66,7 +67,8 @@
    "Taking Back Sunday"
   ],
   "venue": "Utilita Arena",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2027-05-21-weezer"
  },
  {
   "date": "2027-04-16",
@@ -76,7 +78,8 @@
    "Orbital"
   ],
   "venue": "Rock City",
-  "city": "Nottingham, England, United Kingdom"
+  "city": "Nottingham, England, United Kingdom",
+  "id": "2027-04-16-orbital"
  },
  {
   "date": "2027-03-27",
@@ -86,7 +89,8 @@
    "Ren"
   ],
   "venue": "OVO Arena Wembley",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2027-03-27-ren"
  },
  {
   "date": "2027-02-27",
@@ -96,7 +100,8 @@
    "Mad Caddies"
   ],
   "venue": "The Asylum",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2027-02-27-mad-caddies"
  },
  {
   "date": "2027-02-04",
@@ -106,7 +111,8 @@
    "Bicep"
   ],
   "venue": "HMV Vault",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2027-02-04-bicep"
  },
  {
   "date": "2026-11-10",
@@ -118,7 +124,8 @@
    "Adema"
   ],
   "venue": "The Roadmender",
-  "city": "Northampton, England, United Kingdom"
+  "city": "Northampton, England, United Kingdom",
+  "id": "2026-11-10-soil"
  },
  {
   "date": "2026-10-16",
@@ -129,7 +136,8 @@
    "These Wicked Rivers"
   ],
   "venue": "hmv Empire",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2026-10-16-reef"
  },
  {
   "date": "2026-07-21",
@@ -139,7 +147,8 @@
    "The Flaming Lips"
   ],
   "venue": "Civic Hall",
-  "city": "Wolverhampton, England, United Kingdom"
+  "city": "Wolverhampton, England, United Kingdom",
+  "id": "2026-07-21-the-flaming-lips"
  },
  {
   "date": "2026-07-07",
@@ -151,7 +160,8 @@
   ],
   "venue": "O2 Institute",
   "city": "Birmingham, England, United Kingdom",
-  "room": "Institute 2"
+  "room": "Institute 2",
+  "id": "2026-07-07-american-hi-fi"
  },
  {
   "date": "2026-07-03",
@@ -165,7 +175,8 @@
    "Wavves"
   ],
   "venue": "Finsbury Park",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2026-07-03-biffy-clyro"
  },
  {
   "date": "2026-05-23",
@@ -185,7 +196,8 @@
   ],
   "venue": "Hatfield Park",
   "city": "Hatfield, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2026-05-23-slam-dunk-festival-south-2026"
  },
  {
   "date": "2026-05-15",
@@ -195,7 +207,8 @@
    "Max Cooper"
   ],
   "venue": "Warwick Arts Centre",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2026-05-15-max-cooper"
  },
  {
   "date": "2026-03-28",
@@ -206,7 +219,8 @@
    "Trueno"
   ],
   "venue": "Motorpoint Arena",
-  "city": "Nottingham, England, United Kingdom"
+  "city": "Nottingham, England, United Kingdom",
+  "id": "2026-03-28-gorillaz"
  },
  {
   "date": "2025-12-16",
@@ -217,7 +231,8 @@
    "Hayden Thorpe"
   ],
   "venue": "Cambridge Junction",
-  "city": "Cambridge, England, United Kingdom"
+  "city": "Cambridge, England, United Kingdom",
+  "id": "2025-12-16-doves"
  },
  {
   "date": "2025-11-21",
@@ -227,7 +242,8 @@
    "Radiohead"
   ],
   "venue": "The O2",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2025-11-21-radiohead"
  },
  {
   "date": "2025-11-04",
@@ -237,7 +253,8 @@
    "The Enemy"
   ],
   "venue": "Coventry Building Society Arena",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2025-11-04-the-enemy"
  },
  {
   "date": "2025-08-03",
@@ -252,7 +269,8 @@
   ],
   "venue": "Audley End House & Gardens",
   "city": "Saffron Walden, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2025-08-03-heritage-live-2025"
  },
  {
   "date": "2025-08-01",
@@ -265,7 +283,8 @@
   ],
   "venue": "Audley End House & Gardens",
   "city": "Saffron Walden, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2025-08-01-heritage-live-2025"
  },
  {
   "date": "2025-07-06",
@@ -277,7 +296,8 @@
   ],
   "venue": "War Memorial Park",
   "city": "Coventry, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2025-07-06-godiva-festival-2025"
  },
  {
   "date": "2025-06-19",
@@ -287,7 +307,8 @@
    "Pulp"
   ],
   "venue": "Utilita Arena",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2025-06-19-pulp"
  },
  {
   "date": "2025-05-24",
@@ -308,7 +329,8 @@
   ],
   "venue": "Hatfield Park",
   "city": "Hatfield, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2025-05-24-slam-dunk-festival-south-2025"
  },
  {
   "date": "2025-04-25",
@@ -319,7 +341,8 @@
    "Slate"
   ],
   "venue": "Civic Hall",
-  "city": "Wolverhampton, England, United Kingdom"
+  "city": "Wolverhampton, England, United Kingdom",
+  "id": "2025-04-25-manic-street-preachers"
  },
  {
   "date": "2025-03-13",
@@ -334,7 +357,8 @@
    "Karen Dió"
   ],
   "venue": "bp pulse LIVE",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2025-03-13-limp-bizkit"
  },
  {
   "date": "2025-02-04",
@@ -345,7 +369,8 @@
    "Gogol Bordello"
   ],
   "venue": "O2 Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2025-02-04-dropkick-murphys"
  },
  {
   "date": "2024-11-10",
@@ -356,7 +381,8 @@
    "Looking Glass Alice"
   ],
   "venue": "The Tin",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2024-11-10-matters"
  },
  {
   "date": "2024-10-27",
@@ -368,7 +394,8 @@
    "Delivery"
   ],
   "venue": "hmv Empire",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2024-10-27-the-vaccines"
  },
  {
   "date": "2024-10-05",
@@ -379,7 +406,8 @@
    "Kymara"
   ],
   "venue": "Mama Roux",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2024-10-05-bedouin-soundclash"
  },
  {
   "date": "2024-10-03",
@@ -391,7 +419,8 @@
    "Shortstraw"
   ],
   "venue": "O2 Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2024-10-03-the-libertines"
  },
  {
   "date": "2024-08-18",
@@ -404,7 +433,8 @@
    "Shida Shahabi"
   ],
   "venue": "Gunnersbury Park",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2024-08-18-pj-harvey"
  },
  {
   "date": "2024-08-02",
@@ -415,7 +445,8 @@
   ],
   "venue": "Gianpula Village",
   "city": "Ħaż-Żebbuġ, Malta",
-  "festival": true
+  "festival": true,
+  "id": "2024-08-02-world-club-dome-island-edition-malta"
  },
  {
   "date": "2024-05-25",
@@ -435,7 +466,8 @@
   ],
   "venue": "Hatfield Park",
   "city": "Hatfield, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2024-05-25-slam-dunk-festival-2024"
  },
  {
   "date": "2024-04-26",
@@ -446,7 +478,8 @@
    "CanBlaster"
   ],
   "venue": "Royal Albert Hall",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2024-04-26-the-blaze"
  },
  {
   "date": "2023-12-09",
@@ -457,7 +490,8 @@
    "The Home Team"
   ],
   "venue": "O2 Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2023-12-09-the-used"
  },
  {
   "date": "2023-11-10",
@@ -467,7 +501,8 @@
    "Space"
   ],
   "venue": "O2 Academy Brixton",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2023-11-10-space"
  },
  {
   "date": "2023-10-11",
@@ -479,7 +514,8 @@
    "Dashboard Confessional"
   ],
   "venue": "O2 Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2023-10-11-funeral-for-a-friend"
  },
  {
   "date": "2023-08-28",
@@ -491,7 +527,8 @@
    "The Lightning Seeds"
   ],
   "venue": "Sandringham Estate",
-  "city": "Norwich, England, United Kingdom"
+  "city": "Norwich, England, United Kingdom",
+  "id": "2023-08-28-the-who"
  },
  {
   "date": "2023-08-04",
@@ -504,7 +541,8 @@
   ],
   "venue": "Crystal Palace Park",
   "city": "London, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2023-08-04-south-facing-2023"
  },
  {
   "date": "2023-07-20",
@@ -517,7 +555,8 @@
   ],
   "venue": "Jodrell Bank Observatory",
   "city": "Macclesfield, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2023-07-20-bluedot-festival-2023"
  },
  {
   "date": "2023-07-08",
@@ -530,7 +569,8 @@
    "Jockstrap"
   ],
   "venue": "Wembley Stadium",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2023-07-08-blur"
  },
  {
   "date": "2023-06-29",
@@ -541,7 +581,8 @@
    "Sarpa Salpa"
   ],
   "venue": "hmv Empire",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2023-06-29-electric-six"
  },
  {
   "date": "2023-06-15",
@@ -552,7 +593,8 @@
    "Headsticks"
   ],
   "venue": "hmv Empire",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2023-06-15-terrorvision"
  },
  {
   "date": "2023-04-06",
@@ -564,7 +606,8 @@
    "Last Edition"
   ],
   "venue": "The Y Theatre",
-  "city": "Leicester, England, United Kingdom"
+  "city": "Leicester, England, United Kingdom",
+  "id": "2023-04-06-big-d-and-the-kids-table"
  },
  {
   "date": "2023-03-24",
@@ -574,7 +617,8 @@
    "Mad Dog McRea"
   ],
   "venue": "hmv Empire",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2023-03-24-mad-dog-mcrea"
  },
  {
   "date": "2023-03-12",
@@ -585,7 +629,8 @@
    "Punk Rock Factory"
   ],
   "venue": "hmv Empire",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2023-03-12-all-time-low"
  },
  {
   "date": "2023-02-01",
@@ -596,7 +641,8 @@
    "Blue Violet"
   ],
   "venue": "The Roadmender",
-  "city": "Northampton, England, United Kingdom"
+  "city": "Northampton, England, United Kingdom",
+  "id": "2023-02-01-kula-shaker"
  },
  {
   "date": "2022-08-13",
@@ -608,7 +654,8 @@
    "Pet Deaths"
   ],
   "venue": "Audley End House & Gardens",
-  "city": "Saffron Walden, England, United Kingdom"
+  "city": "Saffron Walden, England, United Kingdom",
+  "id": "2022-08-13-elbow"
  },
  {
   "date": "2022-08-06",
@@ -618,7 +665,8 @@
    "Stiff Little Fingers"
   ],
   "venue": "hmv Empire",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2022-08-06-stiff-little-fingers"
  },
  {
   "date": "2022-07-08",
@@ -629,7 +677,8 @@
    "Feeder"
   ],
   "venue": "Blickling Estate",
-  "city": "Blickling, England, United Kingdom"
+  "city": "Blickling, England, United Kingdom",
+  "id": "2022-07-08-bryan-adams"
  },
  {
   "date": "2022-06-22",
@@ -640,7 +689,8 @@
    "William Crighton"
   ],
   "venue": "hmv Empire",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2022-06-22-the-dead-south"
  },
  {
   "date": "2022-06-19",
@@ -652,7 +702,8 @@
    "Confidence Man"
   ],
   "venue": "Kenwood House",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2022-06-19-noel-gallagher-s-high-flying-birds"
  },
  {
   "date": "2022-04-16",
@@ -664,7 +715,8 @@
    "The Dollyrots"
   ],
   "venue": "O2 Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2022-04-16-bowling-for-soup"
  },
  {
   "date": "2022-03-05",
@@ -676,7 +728,8 @@
    "Destroy Boys"
   ],
   "venue": "O2 Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2022-03-05-alkaline-trio"
  },
  {
   "date": "2020-02-12",
@@ -688,7 +741,8 @@
    "Not Ur Girlfrenz"
   ],
   "venue": "O2 Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2020-02-12-bowling-for-soup"
  },
  {
   "date": "2019-11-13",
@@ -700,7 +754,8 @@
    "Lightyear"
   ],
   "venue": "O2 Academy Brixton",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2019-11-13-reel-big-fish"
  },
  {
   "date": "2019-06-13",
@@ -712,7 +767,8 @@
    "Geoff Rickly"
   ],
   "venue": "O2 Institute",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2019-06-13-taking-back-sunday"
  },
  {
   "date": "2018-06-14",
@@ -723,7 +779,8 @@
   ],
   "venue": "OVO Arena Wembley",
   "city": "London, England, United Kingdom",
-  "was": "The SSE Arena, Wembley"
+  "was": "The SSE Arena, Wembley",
+  "id": "2018-06-14-ramin-djawadi"
  },
  {
   "date": "2014-02-23",
@@ -734,7 +791,8 @@
    "Templeton Pek"
   ],
   "venue": "Kasbah",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "id": "2014-02-23-taking-back-sunday"
  },
  {
   "date": "2011-09-01",
@@ -749,7 +807,8 @@
    "So This Is Great Britain"
   ],
   "venue": "O2 Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2011-09-01-taking-back-sunday"
  },
  {
   "date": "2010-11-14",
@@ -760,7 +819,8 @@
    "Rise To Remain"
   ],
   "venue": "Sub91",
-  "city": "Leicester, England, United Kingdom"
+  "city": "Leicester, England, United Kingdom",
+  "id": "2010-11-14-funeral-for-a-friend"
  },
  {
   "date": "2009-09-26",
@@ -772,7 +832,8 @@
    "Pretty & Nice"
   ],
   "venue": "House of Blues",
-  "city": "Las Vegas, Nevada, United States"
+  "city": "Las Vegas, Nevada, United States",
+  "id": "2009-09-26-the-get-up-kids"
  },
  {
   "date": "2008-06-28",
@@ -783,7 +844,8 @@
    "Paperback Hero"
   ],
   "venue": "Universal CityWalk",
-  "city": "Universal City, California, United States"
+  "city": "Universal City, California, United States",
+  "id": "2008-06-28-lucy-lawless"
  },
  {
   "date": "2008-05-11",
@@ -800,7 +862,8 @@
   ],
   "venue": "Earls Court",
   "city": "London, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2008-05-11-give-it-a-name-2008-sunday"
  },
  {
   "date": "2008-05-10",
@@ -817,7 +880,8 @@
   ],
   "venue": "Earls Court",
   "city": "London, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2008-05-10-give-it-a-name-2008-saturday"
  },
  {
   "date": "2008-02-19",
@@ -828,7 +892,8 @@
    "Sparkadia"
   ],
   "venue": "Carling Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2008-02-19-jimmy-eat-world"
  },
  {
   "date": "2008-02-07",
@@ -841,7 +906,8 @@
    "Circa Survive"
   ],
   "venue": "Carling Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2008-02-07-coheed-and-cambria"
  },
  {
   "date": "2008-01-18",
@@ -853,7 +919,8 @@
    "Cartel"
   ],
   "venue": "Carling Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2008-01-18-plain-white-t-s"
  },
  {
   "date": "2007-09-24",
@@ -865,7 +932,8 @@
   ],
   "venue": "bp pulse LIVE",
   "city": "Birmingham, England, United Kingdom",
-  "was": "NEC Arena"
+  "was": "NEC Arena",
+  "id": "2007-09-24-incubus"
  },
  {
   "date": "2007-05-24",
@@ -877,7 +945,8 @@
    "The Receiving End of Sirens"
   ],
   "venue": "Carling Academy",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2007-05-24-funeral-for-a-friend"
  },
  {
   "date": "2006-05-16",
@@ -887,7 +956,8 @@
    "Christian Kane"
   ],
   "venue": "Troubadour",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2006-05-16-christian-kane"
  },
  {
   "date": "2006-02-18",
@@ -898,7 +968,8 @@
   ],
   "venue": "Carling Academy",
   "city": "Birmingham, England, United Kingdom",
-  "room": "Academy 2"
+  "room": "Academy 2",
+  "id": "2006-02-18-orson"
  },
  {
   "date": "2006-02-13",
@@ -910,7 +981,8 @@
    "The Upwelling"
   ],
   "venue": "Rock City",
-  "city": "Nottingham, England, United Kingdom"
+  "city": "Nottingham, England, United Kingdom",
+  "id": "2006-02-13-the-all-american-rejects"
  },
  {
   "date": "2006-01-28",
@@ -920,7 +992,8 @@
    "Fozzy"
   ],
   "venue": "Barfly",
-  "city": "Birmingham, England, United Kingdom"
+  "city": "Birmingham, England, United Kingdom",
+  "id": "2006-01-28-fozzy"
  },
  {
   "date": "2005-11-08",
@@ -932,7 +1005,8 @@
    "Drive By"
   ],
   "venue": "Carling Apollo",
-  "city": "Manchester, England, United Kingdom"
+  "city": "Manchester, England, United Kingdom",
+  "id": "2005-11-08-my-chemical-romance"
  },
  {
   "date": "2005-06-07",
@@ -943,7 +1017,8 @@
    "Armor for Sleep"
   ],
   "venue": "Electric Ballroom",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "id": "2005-06-07-fightstar"
  },
  {
   "date": "2005-05-22",
@@ -955,7 +1030,8 @@
    "Hopesfall"
   ],
   "venue": "The Charlotte",
-  "city": "Leicester, England, United Kingdom"
+  "city": "Leicester, England, United Kingdom",
+  "id": "2005-05-22-tsunami-bomb"
  },
  {
   "date": "2004-11-25",
@@ -965,7 +1041,8 @@
    "No Comply"
   ],
   "venue": "The Charlotte",
-  "city": "Leicester, England, United Kingdom"
+  "city": "Leicester, England, United Kingdom",
+  "id": "2004-11-25-no-comply"
  },
  {
   "date": "2004-11-16",
@@ -978,7 +1055,8 @@
   ],
   "venue": "Rock City",
   "city": "Nottingham, England, United Kingdom",
-  "room": "Basement"
+  "room": "Basement",
+  "id": "2004-11-16-the-vandals"
  },
  {
   "date": "2004-11-12",
@@ -988,7 +1066,8 @@
    "Spunge"
   ],
   "venue": "The Roadmender",
-  "city": "Northampton, England, United Kingdom"
+  "city": "Northampton, England, United Kingdom",
+  "id": "2004-11-12-spunge"
  },
  {
   "date": "2004-10-26",
@@ -1000,7 +1079,8 @@
    "Throw Rag"
   ],
   "venue": "Rock City",
-  "city": "Nottingham, England, United Kingdom"
+  "city": "Nottingham, England, United Kingdom",
+  "id": "2004-10-26-mad-caddies"
  },
  {
   "date": "2003-07-20",
@@ -1012,7 +1092,8 @@
   ],
   "venue": "Victoria Park",
   "city": "Leicester, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2003-07-20-one-big-sunday-2003"
  },
  {
   "date": "2003-06-06",
@@ -1024,7 +1105,8 @@
   ],
   "venue": "War Memorial Park",
   "city": "Coventry, England, United Kingdom",
-  "festival": true
+  "festival": true,
+  "id": "2003-06-06-godiva-festival-2003"
  },
  {
   "date": "2003-03-07",
@@ -1035,6 +1117,7 @@
    "I Am Kloot"
   ],
   "venue": "De Montfort University",
-  "city": "Leicester, England, United Kingdom"
+  "city": "Leicester, England, United Kingdom",
+  "id": "2003-03-07-turin-brakes"
  }
 ]

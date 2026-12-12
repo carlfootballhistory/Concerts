@@ -3,12 +3,13 @@ const MONTHS=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov",
 const todayISO=new Date().toISOString().slice(0,10);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;","\"":"&quot;","'":"&#39;"}[c]));
 const town=c=>c.split(",")[0];
-const q=s=>"gigs.html?q="+encodeURIComponent(s);
-const vq=(v,c)=>"gigs.html?v="+encodeURIComponent(v)+"&c="+encodeURIComponent(c);
+const ROOT=document.body.dataset.root||"";
+const q=s=>ROOT+"gigs.html?q="+encodeURIComponent(s);
+const vq=(v,c)=>ROOT+"gigs.html?v="+encodeURIComponent(v)+"&c="+encodeURIComponent(c);
 const vkey=g=>g.venue+"|"+town(g.city);
 const slug=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
-window.GIGS.forEach(g=>{g.id=g.date+"-"+slug(g.festival?g.event:(g.bands[0]||g.event||"gig"));});
-const gq=g=>"gig.html?id="+g.id;
+window.GIGS.forEach(g=>{if(!g.id)g.id=g.date+"-"+slug(g.festival?g.event:(g.bands[0]||g.event||"gig"));});
+const gq=g=>ROOT+"gig/"+g.id+".html";
 const ALL=window.GIGS.slice().sort((a,b)=>b.date.localeCompare(a.date));
 const PAST=ALL.filter(g=>g.date<=todayISO), UP=ALL.filter(g=>g.date>todayISO).reverse();
 const FEST=PAST.filter(g=>g.festival);
@@ -113,7 +114,7 @@ venues(){
     ${[...o.v].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([v,n])=>`<a class="vrow" href="${vq(v,c)}">${esc(v)}${was.has(v+"|"+c)?` <small>(formerly ${esc(was.get(v+"|"+c))})</small>`:""}<span>${n}</span></a>`+roomRows(v,c)).join("")}</div>`;}).join("")}</div>`;
 },
 gig(){
-  const id=new URLSearchParams(location.search).get("id");
+  const id=document.body.dataset.id||new URLSearchParams(location.search).get("id");
   const i=ALL.findIndex(g=>g.id===id), g=ALL[i];
   if(!g){$("app").innerHTML=`<div class="empty">Gig not found. <a href="gigs.html">See all gigs</a></div>`;return;}
   const up=g.date>todayISO, fest=!!g.festival;
