@@ -149,8 +149,9 @@
    "American Hi-Fi",
    "Don't Panic"
   ],
-  "venue": "O2 Institute2, O2 Institute Birmingham",
-  "city": "Birmingham, England, United Kingdom"
+  "venue": "O2 Institute Birmingham",
+  "city": "Birmingham, England, United Kingdom",
+  "room": "Institute 2"
  },
  {
   "date": "2026-07-03",
@@ -893,8 +894,9 @@
   "bands": [
    "Orson"
   ],
-  "venue": "Carling Academy2, Carling Academy Birmingham",
-  "city": "Birmingham, England, United Kingdom"
+  "venue": "Carling Academy Birmingham",
+  "city": "Birmingham, England, United Kingdom",
+  "room": "Academy 2"
  },
  {
   "date": "2006-02-13",
@@ -972,8 +974,9 @@
    "Audio Karate",
    "The God Awfuls"
   ],
-  "venue": "Rock City Basement",
-  "city": "Nottingham, England, United Kingdom"
+  "venue": "Rock City",
+  "city": "Nottingham, England, United Kingdom",
+  "room": "Basement"
  },
  {
   "date": "2004-11-12",

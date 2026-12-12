@@ -31,7 +31,7 @@ function gigHTML(g,up){
   return `<div class="gig${up?" up":""}">
     <div class="date"><div class="d">${+d}</div><div class="m">${MONTHS[m-1]} ${y.slice(2)}</div></div>
     <div><div class="head"><a href="${q(head)}">${esc(head)}</a>${badge}</div>${support}
-      <div class="where"><a href="${q(g.venue)}">${esc(g.venue)}</a> <span>· ${esc(town(g.city))}${end}</span></div></div></div>`;
+      <div class="where"><a href="${q(g.venue)}">${esc(g.venue)}</a>${g.room?` <span>(${esc(g.room)})</span>`:""} <span>· ${esc(town(g.city))}${end}</span></div></div></div>`;
 }
 function byYear(list){let h="",yr="";list.forEach(g=>{const y=g.date.slice(0,4);if(y!==yr){yr=y;h+=`<div class="yearhead">${y}</div>`;}h+=gigHTML(g);});return h;}
 function bars(entries,href){const max=entries[0][1];return entries.map(([k,n])=>`<a class="bar" href="${href(k)}"><span class="name">${esc(k)}</span><span class="n">${n}</span><div class="track"><div class="fill" style="width:${n/max*100}%"></div></div></a>`).join("");}
@@ -74,7 +74,7 @@ gigs(){
   const render=()=>{
     const s=input.value.trim().toLowerCase();
     const all=PAST.concat(UP.slice().reverse());
-    const list=s?all.filter(g=>[g.date.slice(0,4),g.event||"",g.venue,g.city,...g.bands].join(" | ").toLowerCase().includes(s)).sort((a,b)=>b.date.localeCompare(a.date)):PAST;
+    const list=s?all.filter(g=>[g.date.slice(0,4),g.event||"",g.venue,g.room||"",g.city,...g.bands].join(" | ").toLowerCase().includes(s)).sort((a,b)=>b.date.localeCompare(a.date)):PAST;
     $("cnt").textContent=s?`${list.length} matching`:`${PAST.length}`;
     $("list").innerHTML=list.length?byYear(list):`<div class="empty">No gigs match “${esc(input.value)}”.</div>`;
     history.replaceState(null,"",s?`?q=${encodeURIComponent(input.value.trim())}`:location.pathname);
@@ -93,14 +93,17 @@ upcoming(){
 acts(){const bc=bandCounts();$("app").innerHTML=`<h2>Acts seen <span class="count">${bc.length}</span></h2>`+azList(bc);},
 venues(){
   const cities=new Map();
-  PAST.forEach(g=>{const c=town(g.city);if(!cities.has(c))cities.set(c,{n:0,full:g.city,v:new Map()});const o=cities.get(c);o.n++;o.v.set(g.venue,(o.v.get(g.venue)||0)+1);});
+  const rooms=new Map();
+  PAST.forEach(g=>{const c=town(g.city);if(!cities.has(c))cities.set(c,{n:0,full:g.city,v:new Map()});const o=cities.get(c);o.n++;o.v.set(g.venue,(o.v.get(g.venue)||0)+1);
+    if(!rooms.has(g.venue))rooms.set(g.venue,new Map());const rm=rooms.get(g.venue),k=g.room||"Main room";rm.set(k,(rm.get(k)||0)+1);});
+  const roomRows=v=>{const rm=rooms.get(v);if(rm.size<2)return "";return [...rm].sort((a,b)=>(a[0]==="Main room"?-1:b[0]==="Main room"?1:b[1]-a[1])).map(([r,n])=>`<a class="vrow sub" href="${q(r==="Main room"?v:r)}">${esc(r)}<span>${n}</span></a>`).join("");};
   const list=[...cities].sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0]));
   const vc=venueCounts();
   $("app").innerHTML=`<div class="stats"><div class="stat"><b>${vc.length}</b><small>Venues</small></div><div class="stat"><b>${list.length}</b><small>Towns &amp; cities</small></div></div>
   <div class="az" style="margin-top:20px">${list.map(([c])=>`<a href="#c-${encodeURIComponent(c)}">${esc(c)}</a>`).join("")}</div>
   <div class="cities">${list.map(([c,o])=>{const country=o.full.split(",").pop().trim();return `<div class="card city" id="c-${encodeURIComponent(c)}">
     <h3 class="cityname"><a href="${q(c)}">${esc(c)}</a>${country!=="United Kingdom"?` <span>${esc(country)}</span>`:""}<em>${o.n} gig${o.n==1?"":"s"}</em></h3>
-    ${[...o.v].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([v,n])=>`<a class="vrow" href="${q(v)}">${esc(v)}<span>${n}</span></a>`).join("")}</div>`;}).join("")}</div>`;
+    ${[...o.v].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([v,n])=>`<a class="vrow" href="${q(v)}">${esc(v)}<span>${n}</span></a>`+roomRows(v)).join("")}</div>`;}).join("")}</div>`;
 },
 stats(){
   const yc=new Map(tally(PAST,g=>[g.date.slice(0,4)])), lastY=+todayISO.slice(0,4), max=Math.max(...yc.values());

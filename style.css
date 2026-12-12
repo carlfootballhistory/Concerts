@@ -82,3 +82,7 @@ footer{color:var(--muted);font-size:.85rem;padding:40px 0 60px;border-top:1px so
 a.vrow{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px dashed var(--line);color:var(--text);text-decoration:none}
 a.vrow:hover{color:var(--accent2)}
 a.vrow span{color:var(--muted);font-variant-numeric:tabular-nums}
+a.vrow.sub{padding:3px 0 3px 16px;border-top:none;color:var(--muted);font-size:.9rem}
+a.vrow.sub::before{content:"↳";margin-right:6px;margin-left:-16px;width:10px;display:inline-block}
+a.vrow.sub{justify-content:flex-start}
+a.vrow.sub span{margin-left:auto}
