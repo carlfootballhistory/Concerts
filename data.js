@@ -65,7 +65,7 @@ window.GIGS=[
 "Weezer",
 "Taking Back Sunday"
 ],
-"venue": "Utilita Arena Birmingham",
+"venue": "Utilita Arena",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -138,7 +138,7 @@ window.GIGS=[
 "bands": [
 "The Flaming Lips"
 ],
-"venue": "Civic Hall, University of Wolverhampton at The Halls",
+"venue": "Civic Hall",
 "city": "Wolverhampton, England, United Kingdom"
 },
 {
@@ -149,7 +149,7 @@ window.GIGS=[
 "American Hi-Fi",
 "Don't Panic"
 ],
-"venue": "O2 Institute Birmingham",
+"venue": "O2 Institute",
 "city": "Birmingham, England, United Kingdom",
 "room": "Institute 2"
 },
@@ -205,7 +205,7 @@ window.GIGS=[
 "Gorillaz",
 "Trueno"
 ],
-"venue": "Motorpoint Arena Nottingham",
+"venue": "Motorpoint Arena",
 "city": "Nottingham, England, United Kingdom"
 },
 {
@@ -286,7 +286,7 @@ window.GIGS=[
 "bands": [
 "Pulp"
 ],
-"venue": "Utilita Arena Birmingham",
+"venue": "Utilita Arena",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -318,7 +318,7 @@ window.GIGS=[
 "Manic Street Preachers",
 "Slate"
 ],
-"venue": "Civic Hall, University of Wolverhampton at The Halls",
+"venue": "Civic Hall",
 "city": "Wolverhampton, England, United Kingdom"
 },
 {
@@ -344,7 +344,7 @@ window.GIGS=[
 "Dropkick Murphys",
 "Gogol Bordello"
 ],
-"venue": "O2 Academy Birmingham",
+"venue": "O2 Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -390,7 +390,7 @@ window.GIGS=[
 "Laurie Wright",
 "Shortstraw"
 ],
-"venue": "O2 Academy Birmingham",
+"venue": "O2 Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -456,7 +456,7 @@ window.GIGS=[
 "The Used",
 "The Home Team"
 ],
-"venue": "O2 Academy Birmingham",
+"venue": "O2 Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -478,7 +478,7 @@ window.GIGS=[
 "Defects",
 "Dashboard Confessional"
 ],
-"venue": "O2 Academy Birmingham",
+"venue": "O2 Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -663,7 +663,7 @@ window.GIGS=[
 "Lit",
 "The Dollyrots"
 ],
-"venue": "O2 Academy Birmingham",
+"venue": "O2 Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -675,7 +675,7 @@ window.GIGS=[
 "Taking Back Sunday",
 "Destroy Boys"
 ],
-"venue": "O2 Academy Birmingham",
+"venue": "O2 Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -687,7 +687,7 @@ window.GIGS=[
 "Simple Plan",
 "Not Ur Girlfrenz"
 ],
-"venue": "O2 Academy Birmingham",
+"venue": "O2 Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -711,7 +711,7 @@ window.GIGS=[
 "The Frights",
 "Geoff Rickly"
 ],
-"venue": "O2 Institute Birmingham",
+"venue": "O2 Institute",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -721,8 +721,9 @@ window.GIGS=[
 "bands": [
 "Ramin Djawadi"
 ],
-"venue": "The SSE Arena, Wembley",
-"city": "London, England, United Kingdom"
+"venue": "OVO Arena Wembley",
+"city": "London, England, United Kingdom",
+"was": "The SSE Arena, Wembley"
 },
 {
 "date": "2014-02-23",
@@ -747,7 +748,7 @@ window.GIGS=[
 "So This Is Great Britain",
 "Taking Back Sunday"
 ],
-"venue": "O2 Academy Birmingham",
+"venue": "O2 Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -770,7 +771,7 @@ window.GIGS=[
 "Youth Group",
 "Pretty & Nice"
 ],
-"venue": "House of Blues Las Vegas, Mandalay Bay",
+"venue": "House of Blues",
 "city": "Las Vegas, Nevada, United States"
 },
 {
@@ -826,7 +827,7 @@ window.GIGS=[
 "Jimmy Eat World",
 "Sparkadia"
 ],
-"venue": "Carling Academy Birmingham",
+"venue": "Carling Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -839,7 +840,7 @@ window.GIGS=[
 "Fightstar",
 "Circa Survive"
 ],
-"venue": "Carling Academy Birmingham",
+"venue": "Carling Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -851,7 +852,7 @@ window.GIGS=[
 "Boys Like Girls",
 "Cartel"
 ],
-"venue": "Carling Academy Birmingham",
+"venue": "Carling Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -862,8 +863,9 @@ window.GIGS=[
 "Incubus",
 "Puggy"
 ],
-"venue": "NEC Arena",
-"city": "Birmingham, England, United Kingdom"
+"venue": "bp pulse LIVE",
+"city": "Birmingham, England, United Kingdom",
+"was": "NEC Arena"
 },
 {
 "date": "2007-05-24",
@@ -874,7 +876,7 @@ window.GIGS=[
 "Haunts",
 "The Receiving End of Sirens"
 ],
-"venue": "Carling Academy Birmingham",
+"venue": "Carling Academy",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -894,7 +896,7 @@ window.GIGS=[
 "bands": [
 "Orson"
 ],
-"venue": "Carling Academy Birmingham",
+"venue": "Carling Academy",
 "city": "Birmingham, England, United Kingdom",
 "room": "Academy 2"
 },
@@ -917,7 +919,7 @@ window.GIGS=[
 "bands": [
 "Fozzy"
 ],
-"venue": "Birmingham Barfly",
+"venue": "Barfly",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -929,7 +931,7 @@ window.GIGS=[
 "Every Time I Die",
 "Drive By"
 ],
-"venue": "Carling Apollo Manchester",
+"venue": "Carling Apollo",
 "city": "Manchester, England, United Kingdom"
 },
 {
@@ -940,7 +942,7 @@ window.GIGS=[
 "Fightstar",
 "Armor for Sleep"
 ],
-"venue": "Electric Ballroom Camden",
+"venue": "Electric Ballroom",
 "city": "London, England, United Kingdom"
 },
 {
