@@ -11,7 +11,7 @@ window.GIGS=[
 "The Interrupters",
 "Grade 2",
 "Killswitch Engage",
-"bear tooth",
+"Beartooth",
 "The Amity Affliction",
 "Melrose Ave",
 "Wage War",
@@ -50,7 +50,7 @@ window.GIGS=[
 "Games We Play",
 "Joyce Manor",
 "Super Sometimes",
-"Shorline",
+"Shoreline",
 "Car Underwater"
 ],
 "venue": "Hatfield Park",
@@ -571,7 +571,7 @@ window.GIGS=[
 "end": null,
 "event": null,
 "bands": [
-"Mad Dog Mcrea"
+"Mad Dog McRea"
 ],
 "venue": "hmv Empire",
 "city": "Coventry, England, United Kingdom"
@@ -696,7 +696,7 @@ window.GIGS=[
 "event": null,
 "bands": [
 "Reel Big Fish",
-"[Spunge]",
+"Spunge",
 "Lightyear"
 ],
 "venue": "O2 Academy Brixton",
@@ -985,7 +985,7 @@ window.GIGS=[
 "end": null,
 "event": null,
 "bands": [
-"[Spunge]"
+"Spunge"
 ],
 "venue": "The Roadmender",
 "city": "Northampton, England, United Kingdom"
