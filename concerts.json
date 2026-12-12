@@ -55,7 +55,8 @@
    "Loathe"
   ],
   "venue": "Hatfield Park",
-  "city": "Hatfield, England, United Kingdom"
+  "city": "Hatfield, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2027-05-21",
@@ -224,7 +225,8 @@
    "Heriot"
   ],
   "venue": "Hatfield Park",
-  "city": "Hatfield, England, United Kingdom"
+  "city": "Hatfield, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2026-05-15",
@@ -281,7 +283,7 @@
  {
   "date": "2025-08-03",
   "end": null,
-  "event": "Heritage Live: Underworld",
+  "event": "Heritage Live 2025",
   "bands": [
    "Underworld",
    "Simian Mobile Disco",
@@ -290,19 +292,21 @@
    "Fish56Octagon"
   ],
   "venue": "Audley End House & Gardens",
-  "city": "Saffron Walden, England, United Kingdom"
+  "city": "Saffron Walden, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2025-08-01",
   "end": null,
-  "event": "Heritage Live",
+  "event": "Heritage Live 2025",
   "bands": [
    "Roger Daltrey",
    "Ocean Colour Scene",
    "Cast"
   ],
   "venue": "Audley End House & Gardens",
-  "city": "Saffron Walden, England, United Kingdom"
+  "city": "Saffron Walden, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2025-07-06",
@@ -315,7 +319,8 @@
    "Diversity"
   ],
   "venue": "War Memorial Park, Coventry",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2025-06-19",
@@ -382,7 +387,8 @@
    "WARGASM"
   ],
   "venue": "Hatfield Park",
-  "city": "Hatfield, England, United Kingdom"
+  "city": "Hatfield, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2025-04-25",
@@ -498,7 +504,8 @@
    "Shouse"
   ],
   "venue": "Gianpula Village",
-  "city": "Ħaż-Żebbuġ, Malta"
+  "city": "Ħaż-Żebbuġ, Malta",
+  "festival": true
  },
  {
   "date": "2024-05-25",
@@ -553,7 +560,8 @@
    "RØRY"
   ],
   "venue": "Hatfield Park",
-  "city": "Hatfield, England, United Kingdom"
+  "city": "Hatfield, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2024-04-26",
@@ -623,7 +631,8 @@
    "The Black Angels"
   ],
   "venue": "Crystal Palace Park",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2023-07-20",
@@ -677,7 +686,8 @@
    "Blues Harvest"
   ],
   "venue": "Jodrell Bank Observatory",
-  "city": "Macclesfield, England, United Kingdom"
+  "city": "Macclesfield, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2023-07-08",
@@ -973,7 +983,8 @@
    "Mexicolas"
   ],
   "venue": "Earls Court",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2008-05-10",
@@ -996,7 +1007,8 @@
    "Broadway Calls"
   ],
   "venue": "Earls Court",
-  "city": "London, England, United Kingdom"
+  "city": "London, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2008-02-19",
@@ -1192,7 +1204,8 @@
    "Big Brovaz"
   ],
   "venue": "Victoria Park",
-  "city": "Leicester, England, United Kingdom"
+  "city": "Leicester, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2003-06-06",
@@ -1207,7 +1220,8 @@
    "Proud Mary"
   ],
   "venue": "War Memorial Park, Coventry",
-  "city": "Coventry, England, United Kingdom"
+  "city": "Coventry, England, United Kingdom",
+  "festival": true
  },
  {
   "date": "2003-03-07",
