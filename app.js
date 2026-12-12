@@ -91,7 +91,17 @@ upcoming(){
   $("app").innerHTML=UP.length?`<h2>Booked <span class="count">${UP.length}</span></h2>${UP.map(g=>gigHTML(g,true)).join("")}`:`<div class="empty">Nothing booked yet.</div>`;
 },
 acts(){const bc=bandCounts();$("app").innerHTML=`<h2>Acts seen <span class="count">${bc.length}</span></h2>`+azList(bc);},
-venues(){const vc=venueCounts();$("app").innerHTML=`<h2>Most visited</h2><div class="card">${bars(vc.slice(0,10),q)}</div><h2>All venues <span class="count">${vc.length}</span></h2>`+azList(vc);},
+venues(){
+  const cities=new Map();
+  PAST.forEach(g=>{const c=town(g.city);if(!cities.has(c))cities.set(c,{n:0,full:g.city,v:new Map()});const o=cities.get(c);o.n++;o.v.set(g.venue,(o.v.get(g.venue)||0)+1);});
+  const list=[...cities].sort((a,b)=>b[1].n-a[1].n||a[0].localeCompare(b[0]));
+  const vc=venueCounts();
+  $("app").innerHTML=`<div class="stats"><div class="stat"><b>${vc.length}</b><small>Venues</small></div><div class="stat"><b>${list.length}</b><small>Towns &amp; cities</small></div></div>
+  <div class="az" style="margin-top:20px">${list.map(([c])=>`<a href="#c-${encodeURIComponent(c)}">${esc(c)}</a>`).join("")}</div>
+  <div class="cities">${list.map(([c,o])=>{const country=o.full.split(",").pop().trim();return `<div class="card city" id="c-${encodeURIComponent(c)}">
+    <h3 class="cityname"><a href="${q(c)}">${esc(c)}</a>${country!=="United Kingdom"?` <span>${esc(country)}</span>`:""}<em>${o.n} gig${o.n==1?"":"s"}</em></h3>
+    ${[...o.v].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([v,n])=>`<a class="vrow" href="${q(v)}">${esc(v)}<span>${n}</span></a>`).join("")}</div>`;}).join("")}</div>`;
+},
 stats(){
   const yc=new Map(tally(PAST,g=>[g.date.slice(0,4)])), lastY=+todayISO.slice(0,4), max=Math.max(...yc.values());
   let yh="";for(let y=+first;y<=lastY;y++){const n=yc.get(String(y))||0;yh+=n?`<a href="${q(String(y))}" title="${y}: ${n} gig${n==1?"":"s"}" style="height:${Math.max(n/max*100,4)}%"></a>`:`<span title="${y}: none" style="height:2%"></span>`;}

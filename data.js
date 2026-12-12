@@ -274,7 +274,7 @@ window.GIGS=[
 "Ocean Colour Scene",
 "YolanDa Brown"
 ],
-"venue": "War Memorial Park, Coventry",
+"venue": "War Memorial Park",
 "city": "Coventry, England, United Kingdom",
 "festival": true
 },
@@ -332,7 +332,7 @@ window.GIGS=[
 "N8NoFace",
 "Karen Dió"
 ],
-"venue": "bp pulse LIVE, National Exhibition Centre",
+"venue": "bp pulse LIVE",
 "city": "Birmingham, England, United Kingdom"
 },
 {
@@ -1017,7 +1017,7 @@ window.GIGS=[
 "Har Mar Superstar",
 "Biffy Clyro"
 ],
-"venue": "War Memorial Park, Coventry",
+"venue": "War Memorial Park",
 "city": "Coventry, England, United Kingdom",
 "festival": true
 },

@@ -73,3 +73,12 @@ button.clear{background:none;border:1px solid var(--line);color:var(--muted);bor
 .tile b{display:block;font-size:1.1rem;margin-bottom:4px}
 .tile span{color:var(--muted);font-size:.92rem}
 footer{color:var(--muted);font-size:.85rem;padding:40px 0 60px;border-top:1px solid var(--line);margin-top:40px}
+.cities{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:16px;align-items:start}
+.cities .card{margin:0;scroll-margin-top:64px}
+.cityname{display:flex;align-items:baseline;gap:8px;font-size:1.05rem!important;text-transform:none!important;letter-spacing:0!important;color:var(--accent2)!important}
+.cityname a{color:inherit;text-decoration:none}
+.cityname span{color:var(--muted);font-size:.8rem;font-weight:500}
+.cityname em{margin-left:auto;font-style:normal;color:var(--muted);font-size:.8rem;font-weight:500}
+a.vrow{display:flex;justify-content:space-between;gap:10px;padding:5px 0;border-top:1px dashed var(--line);color:var(--text);text-decoration:none}
+a.vrow:hover{color:var(--accent2)}
+a.vrow span{color:var(--muted);font-variant-numeric:tabular-nums}
