@@ -31,8 +31,8 @@ function gigHTML(g,up){
   const end=g.end?` · until ${+g.end.slice(8)} ${MONTHS[+g.end.slice(5,7)-1]}`:"";
   const badge=fest?`<span class="event fest">Festival</span>`:g.event?`<span class="event">${esc(g.event)}</span>`:"";
   return `<div class="gig${up?" up":""}">
-    <div class="date"><div class="d">${+d}</div><div class="m">${MONTHS[m-1]} ${y.slice(2)}</div></div>
-    <div><div class="head"><a href="${q(head)}">${esc(head)}</a>${badge}</div>${support}
+    <div class="date"><div class="m">${MONTHS[m-1]}</div><div class="d">${+d}</div><div class="y">${y}</div></div>
+    <div class="body"><div class="head"><a href="${q(head)}">${esc(head)}</a>${badge}</div>${support}
       <div class="where"><a href="${vq(g.venue,town(g.city))}">${esc(g.venue)}</a>${g.room?` <span>(${esc(g.room)})</span>`:""}${g.was?` <span>(then ${esc(g.was)})</span>`:""} <span>· ${esc(town(g.city))}${end}</span></div></div></div>`;
 }
 function byYear(list){let h="",yr="";list.forEach(g=>{const y=g.date.slice(0,4);if(y!==yr){yr=y;h+=`<div class="yearhead">${y}</div>`;}h+=gigHTML(g);});return h;}
