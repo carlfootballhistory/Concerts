@@ -6,6 +6,9 @@ const town=c=>c.split(",")[0];
 const q=s=>"gigs.html?q="+encodeURIComponent(s);
 const vq=(v,c)=>"gigs.html?v="+encodeURIComponent(v)+"&c="+encodeURIComponent(c);
 const vkey=g=>g.venue+"|"+town(g.city);
+const slug=s=>s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+window.GIGS.forEach(g=>{g.id=g.date+"-"+slug(g.festival?g.event:(g.bands[0]||g.event||"gig"));});
+const gq=g=>"gig.html?id="+g.id;
 const ALL=window.GIGS.slice().sort((a,b)=>b.date.localeCompare(a.date));
 const PAST=ALL.filter(g=>g.date<=todayISO), UP=ALL.filter(g=>g.date>todayISO).reverse();
 const FEST=PAST.filter(g=>g.festival);
@@ -30,9 +33,9 @@ function gigHTML(g,up){
   }
   const end=g.end?` · until ${+g.end.slice(8)} ${MONTHS[+g.end.slice(5,7)-1]}`:"";
   const badge=fest?`<span class="event fest">Festival</span>`:g.event?`<span class="event">${esc(g.event)}</span>`:"";
-  return `<div class="gig${up?" up":""}">
+  return `<div class="gig${up?" up":""}" data-href="${gq(g)}">
     <div class="date"><div class="m">${MONTHS[m-1]}</div><div class="d">${+d}</div><div class="y">${y}</div></div>
-    <div class="body"><div class="head"><a href="${q(head)}">${esc(head)}</a>${badge}</div>${support}
+    <div class="body"><div class="head"><a href="${gq(g)}">${esc(head)}</a>${badge}</div>${support}
       <div class="where"><a href="${vq(g.venue,town(g.city))}">${esc(g.venue)}</a>${g.room?` <span>(${esc(g.room)})</span>`:""}${g.was?` <span>(then ${esc(g.was)})</span>`:""} <span>· ${esc(town(g.city))}${end}</span></div></div></div>`;
 }
 function byYear(list){let h="",yr="";list.forEach(g=>{const y=g.date.slice(0,4);if(y!==yr){yr=y;h+=`<div class="yearhead">${y}</div>`;}h+=gigHTML(g);});return h;}
@@ -109,6 +112,30 @@ venues(){
     <h3 class="cityname"><a href="${q(c)}">${esc(c)}</a>${country!=="United Kingdom"?` <span>${esc(country)}</span>`:""}<em>${o.n} gig${o.n==1?"":"s"}</em></h3>
     ${[...o.v].sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).map(([v,n])=>`<a class="vrow" href="${vq(v,c)}">${esc(v)}${was.has(v+"|"+c)?` <small>(formerly ${esc(was.get(v+"|"+c))})</small>`:""}<span>${n}</span></a>`+roomRows(v,c)).join("")}</div>`;}).join("")}</div>`;
 },
+gig(){
+  const id=new URLSearchParams(location.search).get("id");
+  const i=ALL.findIndex(g=>g.id===id), g=ALL[i];
+  if(!g){$("app").innerHTML=`<div class="empty">Gig not found. <a href="gigs.html">See all gigs</a></div>`;return;}
+  const up=g.date>todayISO, fest=!!g.festival;
+  const dt=d=>new Date(d+"T12:00:00").toLocaleDateString("en-GB",{weekday:"long",day:"numeric",month:"long",year:"numeric"});
+  const title=fest?g.event:(g.bands[0]||g.event);
+  document.title=title+" · "+dt(g.date)+" · Carl's Gigs";
+  const h1=document.querySelector("header.hero h1"), sub=document.querySelector("header.hero .sub");
+  h1.textContent=title;
+  sub.innerHTML=`${dt(g.date)}${g.end?` to ${dt(g.end)}`:""}<br><a href="${vq(g.venue,town(g.city))}">${esc(g.venue)}</a>${g.room?` (${esc(g.room)})`:""} · ${esc(g.city.replace(", England, United Kingdom",""))}${g.was?` <span class="was">then ${esc(g.was)}</span>`:""}`;
+  const counts=new Map(bandCounts());
+  const acts=g.bands.map((b,k)=>{const n=counts.get(b)||0;const role=fest?"":(k===0?"Headliner":"Support");
+    return `<a class="act${!fest&&k===0?" top":""}" href="${q(b)}"><span class="num">${k+1}</span><span class="aname">${esc(b)}${role?`<small>${role}</small>`:""}</span><span class="seen">${n>1?`Seen ${n}×`:(up&&!n?"":"")}</span></a>`;}).join("");
+  const sameVenue=ALL.filter(x=>x!==g&&x.venue===g.venue&&town(x.city)===town(g.city));
+  const prev=ALL[i+1], next=ALL[i-1];
+  const mini=x=>`<a class="mini" href="${gq(x)}"><b>${esc(x.festival?x.event:(x.bands[0]||x.event))}</b><span>${new Date(x.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}</span></a>`;
+  $("app").innerHTML=`
+    <div class="gigtags">${up?`<span class="event">Coming up</span>`:""}${fest?`<span class="event fest">Festival</span>`:""}${!fest&&g.event?`<span class="event">${esc(g.event)}</span>`:""}</div>
+    <h2>${fest?(up?"Acts I'm seeing":"Acts I saw"):"Line-up"} <span class="count">${g.bands.length}</span></h2>
+    <div class="acts">${acts}</div>
+    ${sameVenue.length?`<h2>More at ${esc(g.venue)} <span class="count">${sameVenue.length}</span></h2><div class="minis">${sameVenue.map(mini).join("")}</div>`:""}
+    <div class="pager">${prev?`<a href="${gq(prev)}"><small>← Earlier gig</small><b>${esc(prev.festival?prev.event:(prev.bands[0]||prev.event))}</b></a>`:"<span></span>"}${next?`<a class="r" href="${gq(next)}"><small>Later gig →</small><b>${esc(next.festival?next.event:(next.bands[0]||next.event))}</b></a>`:""}</div>`;
+},
 stats(){
   const yc=new Map(tally(PAST,g=>[g.date.slice(0,4)])), lastY=+todayISO.slice(0,4), max=Math.max(...yc.values());
   let yh="";for(let y=+first;y<=lastY;y++){const n=yc.get(String(y))||0;yh+=n?`<a href="${q(String(y))}" title="${y}: ${n} gig${n==1?"":"s"}" style="height:${Math.max(n/max*100,4)}%"></a>`:`<span title="${y}: none" style="height:2%"></span>`;}
@@ -129,5 +156,5 @@ stats(){
 }};
 (R[page]||R.home)();
 document.querySelectorAll("nav.top a.link").forEach(a=>{if(a.dataset.p===page)a.classList.add("on");});
-document.addEventListener("click",e=>{const m=e.target.closest("[data-more]");if(m){m.nextElementSibling.hidden=false;m.remove();}});
+document.addEventListener("click",e=>{const m=e.target.closest("[data-more]");if(m){m.nextElementSibling.hidden=false;m.remove();return;}if(e.target.closest("a,button"))return;const c=e.target.closest(".gig[data-href]");if(c)location.href=c.dataset.href;});
 })();

@@ -145,3 +145,31 @@ a.vrow.sub span{margin-left:auto}
 
 footer{color:var(--muted);font-size:.85rem;padding:40px 0 60px;margin-top:40px}
 footer a{color:var(--muted)}
+.gig[data-href]{cursor:pointer}
+header.hero .sub a{color:var(--text);font-weight:600;text-decoration:none}
+header.hero .sub a:hover{color:var(--accent2)}
+header.hero .sub .was{font-size:.85rem;color:var(--muted)}
+.gigtags{display:flex;gap:8px;flex-wrap:wrap;margin-top:24px}
+.gigtags .event{font-size:.72rem;padding:5px 12px}
+.acts{display:grid;gap:8px}
+a.act{display:grid;grid-template-columns:44px 1fr auto;align-items:center;gap:12px;padding:12px 16px;background:linear-gradient(160deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--text);transition:transform .15s,border-color .15s}
+a.act:hover{transform:translateX(4px);border-color:#ffc24766}
+a.act .num{font-family:var(--display);font-size:1.6rem;line-height:1;color:var(--muted);text-align:center}
+a.act .aname{font-family:var(--display);font-size:1.6rem;line-height:1.05;letter-spacing:.02em}
+a.act .aname small{display:block;font-family:Inter,sans-serif;font-size:.68rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:700;margin-top:2px}
+a.act.top{border-color:#ffc24766;background:linear-gradient(135deg,#2b2214,var(--panel))}
+a.act.top .num{color:var(--accent2)}
+a.act.top .aname{font-size:2.1rem}
+a.act .seen{font-size:.75rem;font-weight:700;color:#1a1408;background:var(--accent2);border-radius:999px;padding:2px 10px}
+a.act .seen:empty{display:none}
+.minis{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+a.mini{display:block;padding:12px 14px;background:var(--panel);border:1px solid var(--line);border-radius:12px;text-decoration:none;color:var(--text)}
+a.mini:hover{border-color:#ffc24766}
+a.mini b{display:block;font-weight:600}
+a.mini span{color:var(--muted);font-size:.85rem}
+.pager{display:flex;justify-content:space-between;gap:12px;margin-top:40px}
+.pager a{flex:1;max-width:48%;padding:14px 18px;background:var(--panel);border:1px solid var(--line);border-radius:14px;text-decoration:none;color:var(--text)}
+.pager a.r{text-align:right;margin-left:auto}
+.pager a:hover{border-color:#ffc24766}
+.pager small{display:block;color:var(--muted);font-size:.78rem;font-weight:600}
+.pager b{font-family:var(--display);font-weight:400;font-size:1.4rem;letter-spacing:.02em}
