@@ -86,4 +86,5 @@ a.vrow.sub{padding:3px 0 3px 16px;border-top:none;color:var(--muted);font-size:.
 a.vrow.sub::before{content:"↳";margin-right:6px;margin-left:-16px;width:10px;display:inline-block}
 a.vrow.sub{justify-content:flex-start}
 a.vrow.sub span{margin-left:auto}
-a.vrow small{color:var(--muted);font-size:.78rem;margin-left:4px;flex:1}
+a.vrow{flex-wrap:wrap}
+a.vrow small{order:3;flex-basis:100%;color:var(--muted);font-size:.78rem;margin:-2px 0 0}
