@@ -295,9 +295,7 @@ window.GIGS=[
 "bands": [
 "A Day To Remember",
 "Neck Deep",
-"Alkaline Trio",
 "The Used",
-"Zebrahead",
 "The Ataris",
 "The Starting Line",
 "Less Than Jake",
@@ -430,7 +428,6 @@ window.GIGS=[
 "Head Automatica",
 "Asking Alexandria",
 "The Blackout",
-"Goldfinger",
 "The Bouncing Souls",
 "Mad Caddies",
 "Big D And The Kids Table"
@@ -791,18 +788,12 @@ window.GIGS=[
 "end": null,
 "event": "Give It A Name 2008",
 "bands": [
-"Paramore",
 "Thirty Seconds to Mars",
-"All Time Low",
-"Cobra Starship",
 "You Me At Six",
 "Billy Talent",
 "Anti-Flag",
-"Finch",
 "Armor for Sleep",
-"Meg & Dia",
 "Glassjaw",
-"The Blackout",
 "The Color Fred"
 ],
 "venue": "Earls Court",
