@@ -1,0 +1,1044 @@
+window.GIGS=[
+{
+"date": "2027-05-30",
+"end": null,
+"event": "Slam Dunk Festival South 2027",
+"bands": [
+"Bowling For Soup",
+"Simple Plan",
+"Reel Big Fish",
+"Less Than Jake",
+"The Interrupters",
+"Grade 2",
+"Killswitch Engage",
+"bear tooth",
+"The Amity Affliction",
+"Melrose Ave",
+"Wage War",
+"ERRA",
+"From Ashes to New",
+"Sleeping With Sirens",
+"The Used",
+"The Maine",
+"We The Kings",
+"The Academy Is...",
+"Cute Is What We Aim For",
+"The Front Bottoms",
+"Four Year Strong",
+"Trophy Eyes",
+"Knuckle Puck",
+"Overgrown",
+"Love Rarely",
+"Hot Milk",
+"Mouth Culture",
+"As December Falls",
+"Red Hook",
+"Cobra Starship",
+"The Paradox",
+"Billy Talent",
+"Forever the Sickest Kids",
+"Superheaven",
+"Amira",
+"The Family Business",
+"Gideon",
+"The Pretty Wild",
+"Novelists",
+"Black Gold",
+"Future Palace",
+"The Haunt",
+"Ben Quad",
+"Games We Play",
+"Joyce Manor",
+"Super Sometimes",
+"Shorline",
+"Car Underwater"
+],
+"venue": "Hatfield Park",
+"city": "Hatfield, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2027-05-21",
+"end": null,
+"event": "The Gathering Worldwide",
+"bands": [
+"Weezer",
+"Taking Back Sunday"
+],
+"venue": "Utilita Arena Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2027-04-16",
+"end": null,
+"event": null,
+"bands": [
+"Orbital"
+],
+"venue": "Rock City",
+"city": "Nottingham, England, United Kingdom"
+},
+{
+"date": "2027-03-27",
+"end": null,
+"event": null,
+"bands": [
+"Ren"
+],
+"venue": "OVO Arena Wembley",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2027-02-27",
+"end": null,
+"event": null,
+"bands": [
+"Mad Caddies"
+],
+"venue": "The Asylum",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2027-02-04",
+"end": null,
+"event": null,
+"bands": [
+"Bicep"
+],
+"venue": "HMV Vault",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2026-11-10",
+"end": null,
+"event": null,
+"bands": [
+"Soil",
+"Finger Eleven",
+"Adema"
+],
+"venue": "The Roadmender",
+"city": "Northampton, England, United Kingdom"
+},
+{
+"date": "2026-10-16",
+"end": null,
+"event": null,
+"bands": [
+"Reef",
+"These Wicked Rivers"
+],
+"venue": "hmv Empire",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2026-07-21",
+"end": null,
+"event": null,
+"bands": [
+"The Flaming Lips"
+],
+"venue": "Civic Hall, University of Wolverhampton at The Halls",
+"city": "Wolverhampton, England, United Kingdom"
+},
+{
+"date": "2026-07-07",
+"end": null,
+"event": "We're F**king Back Tour",
+"bands": [
+"American Hi-Fi",
+"Don't Panic"
+],
+"venue": "O2 Institute2, O2 Institute Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2026-07-03",
+"end": null,
+"event": "The Futique Tour",
+"bands": [
+"Biffy Clyro",
+"Nothing But Thieves",
+"Don Broco",
+"Marmozets",
+"Wavves"
+],
+"venue": "Finsbury Park",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2026-05-23",
+"end": null,
+"event": "Slam Dunk Festival South 2026",
+"bands": [
+"Good Charlotte",
+"Sublime",
+"Taking Back Sunday",
+"Hawthorne Heights",
+"Zebrahead",
+"Dashboard Confessional",
+"Goldfinger",
+"Motion City Soundtrack",
+"Madina Lake",
+"Bayside"
+],
+"venue": "Hatfield Park",
+"city": "Hatfield, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2026-05-15",
+"end": null,
+"event": "Feeling Is Structure Tour",
+"bands": [
+"Max Cooper"
+],
+"venue": "Warwick Arts Centre",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2026-03-28",
+"end": null,
+"event": "The Mountain Tour",
+"bands": [
+"Gorillaz",
+"Trueno"
+],
+"venue": "Motorpoint Arena Nottingham",
+"city": "Nottingham, England, United Kingdom"
+},
+{
+"date": "2025-12-16",
+"end": null,
+"event": null,
+"bands": [
+"Doves",
+"Hayden Thorpe"
+],
+"venue": "Cambridge Junction",
+"city": "Cambridge, England, United Kingdom"
+},
+{
+"date": "2025-11-21",
+"end": null,
+"event": null,
+"bands": [
+"Radiohead"
+],
+"venue": "The O2",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2025-11-04",
+"end": null,
+"event": null,
+"bands": [
+"The Enemy"
+],
+"venue": "Coventry Building Society Arena",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2025-08-03",
+"end": null,
+"event": "Heritage Live 2025",
+"bands": [
+"Underworld",
+"Simian Mobile Disco",
+"Groove Armada",
+"Hot Chip",
+"Fish56Octagon"
+],
+"venue": "Audley End House & Gardens",
+"city": "Saffron Walden, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2025-08-01",
+"end": null,
+"event": "Heritage Live 2025",
+"bands": [
+"Roger Daltrey",
+"Ocean Colour Scene",
+"Cast"
+],
+"venue": "Audley End House & Gardens",
+"city": "Saffron Walden, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2025-07-06",
+"end": null,
+"event": "Godiva Festival 2025",
+"bands": [
+"Ocean Colour Scene",
+"YolanDa Brown"
+],
+"venue": "War Memorial Park, Coventry",
+"city": "Coventry, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2025-06-19",
+"end": null,
+"event": "You Deserve More",
+"bands": [
+"Pulp"
+],
+"venue": "Utilita Arena Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2025-05-24",
+"end": null,
+"event": "Slam Dunk Festival South 2025",
+"bands": [
+"A Day To Remember",
+"Neck Deep",
+"Alkaline Trio",
+"The Used",
+"Zebrahead",
+"The Ataris",
+"The Starting Line",
+"Less Than Jake",
+"Finch",
+"Home Grown",
+"Save Ferris",
+"The Aquabats",
+"Twin Atlantic"
+],
+"venue": "Hatfield Park",
+"city": "Hatfield, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2025-04-25",
+"end": null,
+"event": null,
+"bands": [
+"Manic Street Preachers",
+"Slate"
+],
+"venue": "Civic Hall, University of Wolverhampton at The Halls",
+"city": "Wolverhampton, England, United Kingdom"
+},
+{
+"date": "2025-03-13",
+"end": null,
+"event": "Loserville 2025",
+"bands": [
+"Limp Bizkit",
+"Riff Raff",
+"Bones",
+"Ecca Vandal",
+"N8NoFace",
+"Karen Dió"
+],
+"venue": "bp pulse LIVE, National Exhibition Centre",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2025-02-04",
+"end": null,
+"event": "Europe 2025",
+"bands": [
+"Dropkick Murphys",
+"Gogol Bordello"
+],
+"venue": "O2 Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2024-11-10",
+"end": null,
+"event": null,
+"bands": [
+"MATTERS",
+"Looking Glass Alice"
+],
+"venue": "The Tin",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2024-10-27",
+"end": null,
+"event": "Autumn Tour 2024",
+"bands": [
+"The Vaccines",
+"T Truman",
+"Delivery"
+],
+"venue": "hmv Empire",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2024-10-05",
+"end": null,
+"event": "20 Years of Sounding A Mosaic",
+"bands": [
+"Bedouin Soundclash",
+"Kymara"
+],
+"venue": "Mama Roux",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2024-10-03",
+"end": null,
+"event": null,
+"bands": [
+"The Libertines",
+"Laurie Wright",
+"Shortstraw"
+],
+"venue": "O2 Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2024-08-18",
+"end": null,
+"event": null,
+"bands": [
+"PJ Harvey",
+"Big Thief",
+"Tirzah",
+"Shida Shahabi"
+],
+"venue": "Gunnersbury Park",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2024-08-02",
+"end": "2024-08-04",
+"event": "World Club Dome Island Edition - Malta",
+"bands": [
+"Pan-Pot"
+],
+"venue": "Gianpula Village",
+"city": "Ħaż-Żebbuġ, Malta",
+"festival": true
+},
+{
+"date": "2024-05-25",
+"end": null,
+"event": "Slam Dunk Festival 2024",
+"bands": [
+"You Me At Six",
+"The All-American Rejects",
+"Boys Like Girls",
+"Mallory Knox",
+"Head Automatica",
+"Asking Alexandria",
+"The Blackout",
+"Goldfinger",
+"The Bouncing Souls",
+"Mad Caddies",
+"Big D And The Kids Table"
+],
+"venue": "Hatfield Park",
+"city": "Hatfield, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2024-04-26",
+"end": null,
+"event": null,
+"bands": [
+"The Blaze",
+"CanBlaster"
+],
+"venue": "Royal Albert Hall",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2023-12-09",
+"end": null,
+"event": null,
+"bands": [
+"The Used",
+"The Home Team"
+],
+"venue": "O2 Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2023-11-10",
+"end": null,
+"event": null,
+"bands": [
+"Space"
+],
+"venue": "O2 Academy Brixton",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2023-10-11",
+"end": null,
+"event": "Casually Dressed and Deep in Conversation 20th Anniversary Tour",
+"bands": [
+"Funeral for a Friend",
+"Defects",
+"Dashboard Confessional"
+],
+"venue": "O2 Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2023-08-28",
+"end": null,
+"event": null,
+"bands": [
+"The Who",
+"Richard Ashcroft",
+"The Lightning Seeds"
+],
+"venue": "Sandringham Estate",
+"city": "Norwich, England, United Kingdom"
+},
+{
+"date": "2023-08-04",
+"end": null,
+"event": "South Facing 2023",
+"bands": [
+"Primal Scream",
+"The Jesus and Mary Chain",
+"The Black Angels"
+],
+"venue": "Crystal Palace Park",
+"city": "London, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2023-07-20",
+"end": "2023-07-23",
+"event": "Bluedot Festival 2023",
+"bands": [
+"Django Django",
+"Róisín Murphy",
+"Leftfield"
+],
+"venue": "Jodrell Bank Observatory",
+"city": "Macclesfield, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2023-07-08",
+"end": null,
+"event": null,
+"bands": [
+"Blur",
+"Self Esteem",
+"Sleaford Mods",
+"Jockstrap"
+],
+"venue": "Wembley Stadium",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2023-06-29",
+"end": null,
+"event": null,
+"bands": [
+"Electric Six",
+"Sarpa Salpa"
+],
+"venue": "hmv Empire",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2023-06-15",
+"end": null,
+"event": null,
+"bands": [
+"Terrorvision",
+"Headsticks"
+],
+"venue": "hmv Empire",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2023-04-06",
+"end": null,
+"event": null,
+"bands": [
+"Big D And The Kids Table",
+"Catbite",
+"Last Edition"
+],
+"venue": "The Y Theatre",
+"city": "Leicester, England, United Kingdom"
+},
+{
+"date": "2023-03-24",
+"end": null,
+"event": null,
+"bands": [
+"Mad Dog Mcrea"
+],
+"venue": "hmv Empire",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2023-03-12",
+"end": null,
+"event": null,
+"bands": [
+"All Time Low",
+"Punk Rock Factory"
+],
+"venue": "hmv Empire",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2023-02-01",
+"end": null,
+"event": null,
+"bands": [
+"Kula Shaker",
+"Blue Violet"
+],
+"venue": "The Roadmender",
+"city": "Northampton, England, United Kingdom"
+},
+{
+"date": "2022-08-13",
+"end": null,
+"event": null,
+"bands": [
+"Elbow",
+"Richard Hawley",
+"Pet Deaths"
+],
+"venue": "Audley End House & Gardens",
+"city": "Saffron Walden, England, United Kingdom"
+},
+{
+"date": "2022-08-06",
+"end": null,
+"event": null,
+"bands": [
+"Stiff Little Fingers"
+],
+"venue": "hmv Empire",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2022-07-08",
+"end": null,
+"event": null,
+"bands": [
+"Bryan Adams",
+"Feeder"
+],
+"venue": "Blickling Estate",
+"city": "Blickling, England, United Kingdom"
+},
+{
+"date": "2022-06-22",
+"end": null,
+"event": null,
+"bands": [
+"The Dead South",
+"William Crighton"
+],
+"venue": "hmv Empire",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2022-06-19",
+"end": null,
+"event": null,
+"bands": [
+"Noel Gallagher's High Flying Birds",
+"Jake Bugg",
+"Confidence Man"
+],
+"venue": "Kenwood House",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2022-04-16",
+"end": null,
+"event": null,
+"bands": [
+"Bowling For Soup",
+"Lit",
+"The Dollyrots"
+],
+"venue": "O2 Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2022-03-05",
+"end": null,
+"event": null,
+"bands": [
+"Alkaline Trio",
+"Taking Back Sunday",
+"Destroy Boys"
+],
+"venue": "O2 Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2020-02-12",
+"end": null,
+"event": null,
+"bands": [
+"Bowling For Soup",
+"Simple Plan",
+"Not Ur Girlfrenz"
+],
+"venue": "O2 Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2019-11-13",
+"end": null,
+"event": null,
+"bands": [
+"Reel Big Fish",
+"[Spunge]",
+"Lightyear"
+],
+"venue": "O2 Academy Brixton",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2019-06-13",
+"end": null,
+"event": null,
+"bands": [
+"Taking Back Sunday",
+"The Frights",
+"Geoff Rickly"
+],
+"venue": "O2 Institute Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2018-06-14",
+"end": null,
+"event": "Game of Thrones Live Concert Experience",
+"bands": [
+"Ramin Djawadi"
+],
+"venue": "The SSE Arena, Wembley",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2014-02-23",
+"end": null,
+"event": null,
+"bands": [
+"Taking Back Sunday",
+"Templeton Pek"
+],
+"venue": "Kasbah",
+"city": "Coventry, England, United Kingdom"
+},
+{
+"date": "2011-09-01",
+"end": null,
+"event": null,
+"bands": [
+"No I.D.",
+"Baycat",
+"Last Masquerade",
+"Thatswhatshesaid",
+"So This Is Great Britain",
+"Taking Back Sunday"
+],
+"venue": "O2 Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2010-11-14",
+"end": null,
+"event": null,
+"bands": [
+"Funeral for a Friend",
+"Rise To Remain"
+],
+"venue": "Sub91",
+"city": "Leicester, England, United Kingdom"
+},
+{
+"date": "2009-09-26",
+"end": null,
+"event": null,
+"bands": [
+"The Get Up Kids",
+"Youth Group",
+"Pretty & Nice"
+],
+"venue": "House of Blues Las Vegas, Mandalay Bay",
+"city": "Las Vegas, Nevada, United States"
+},
+{
+"date": "2008-06-28",
+"end": null,
+"event": null,
+"bands": [
+"Lucy Lawless",
+"Paperback Hero"
+],
+"venue": "Universal CityWalk",
+"city": "Universal City, California, United States"
+},
+{
+"date": "2008-05-11",
+"end": null,
+"event": "Give It A Name 2008",
+"bands": [
+"Paramore",
+"Thirty Seconds to Mars",
+"All Time Low",
+"Cobra Starship",
+"You Me At Six",
+"Billy Talent",
+"Anti-Flag",
+"Finch",
+"Armor for Sleep",
+"Meg & Dia",
+"Glassjaw",
+"The Blackout",
+"The Color Fred"
+],
+"venue": "Earls Court",
+"city": "London, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2008-05-10",
+"end": "2008-05-11",
+"event": "Give It A Name 2008",
+"bands": [
+"Paramore",
+"All Time Low",
+"Plain White T's",
+"Cobra Starship",
+"Alkaline Trio",
+"Finch",
+"Meg & Dia"
+],
+"venue": "Earls Court",
+"city": "London, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2008-02-19",
+"end": null,
+"event": null,
+"bands": [
+"Jimmy Eat World",
+"Sparkadia"
+],
+"venue": "Carling Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2008-02-07",
+"end": null,
+"event": "Kerrang! Tour 2008",
+"bands": [
+"Coheed and Cambria",
+"Madina Lake",
+"Fightstar",
+"Circa Survive"
+],
+"venue": "Carling Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2008-01-18",
+"end": null,
+"event": null,
+"bands": [
+"Plain White T's",
+"Boys Like Girls",
+"Cartel"
+],
+"venue": "Carling Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2007-09-24",
+"end": null,
+"event": null,
+"bands": [
+"Incubus",
+"Puggy"
+],
+"venue": "NEC Arena",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2007-05-24",
+"end": null,
+"event": null,
+"bands": [
+"Funeral for a Friend",
+"Haunts",
+"The Receiving End of Sirens"
+],
+"venue": "Carling Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2006-05-16",
+"end": null,
+"event": null,
+"bands": [
+"Christian Kane"
+],
+"venue": "Troubadour",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2006-02-18",
+"end": null,
+"event": null,
+"bands": [
+"Orson"
+],
+"venue": "Carling Academy2, Carling Academy Birmingham",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2006-02-13",
+"end": null,
+"event": null,
+"bands": [
+"The All-American Rejects",
+"Towers Of London",
+"The Upwelling"
+],
+"venue": "Rock City",
+"city": "Nottingham, England, United Kingdom"
+},
+{
+"date": "2006-01-28",
+"end": null,
+"event": null,
+"bands": [
+"Fozzy"
+],
+"venue": "Birmingham Barfly",
+"city": "Birmingham, England, United Kingdom"
+},
+{
+"date": "2005-11-08",
+"end": null,
+"event": "Three Cheers for Sweet Revenge",
+"bands": [
+"My Chemical Romance",
+"Every Time I Die",
+"Drive By"
+],
+"venue": "Carling Apollo Manchester",
+"city": "Manchester, England, United Kingdom"
+},
+{
+"date": "2005-06-07",
+"end": null,
+"event": null,
+"bands": [
+"Fightstar",
+"Armor for Sleep"
+],
+"venue": "Electric Ballroom Camden",
+"city": "London, England, United Kingdom"
+},
+{
+"date": "2005-05-22",
+"end": null,
+"event": null,
+"bands": [
+"Tsunami Bomb",
+"Name Taken",
+"Hopesfall"
+],
+"venue": "The Charlotte",
+"city": "Leicester, England, United Kingdom"
+},
+{
+"date": "2004-11-25",
+"end": null,
+"event": null,
+"bands": [
+"No Comply"
+],
+"venue": "The Charlotte",
+"city": "Leicester, England, United Kingdom"
+},
+{
+"date": "2004-11-16",
+"end": null,
+"event": null,
+"bands": [
+"The Vandals",
+"Audio Karate",
+"The God Awfuls"
+],
+"venue": "Rock City Basement",
+"city": "Nottingham, England, United Kingdom"
+},
+{
+"date": "2004-11-12",
+"end": null,
+"event": null,
+"bands": [
+"[Spunge]"
+],
+"venue": "The Roadmender",
+"city": "Northampton, England, United Kingdom"
+},
+{
+"date": "2004-10-26",
+"end": null,
+"event": null,
+"bands": [
+"Mad Caddies",
+"Belvedere",
+"Throw Rag"
+],
+"venue": "Rock City",
+"city": "Nottingham, England, United Kingdom"
+},
+{
+"date": "2003-07-20",
+"end": null,
+"event": "One Big Sunday 2003",
+"bands": [
+"Electric Six",
+"Busted"
+],
+"venue": "Victoria Park",
+"city": "Leicester, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2003-06-06",
+"end": null,
+"event": "Godiva Festival 2003",
+"bands": [
+"Har Mar Superstar",
+"Biffy Clyro"
+],
+"venue": "War Memorial Park, Coventry",
+"city": "Coventry, England, United Kingdom",
+"festival": true
+},
+{
+"date": "2003-03-07",
+"end": null,
+"event": null,
+"bands": [
+"Turin Brakes",
+"I Am Kloot"
+],
+"venue": "De Montfort University",
+"city": "Leicester, England, United Kingdom"
+}
+];
