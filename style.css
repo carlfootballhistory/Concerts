@@ -173,3 +173,7 @@ a.mini span{color:var(--muted);font-size:.85rem}
 .pager a:hover{border-color:#ffc24766}
 .pager small{display:block;color:var(--muted);font-size:.78rem;font-weight:600}
 .pager b{font-family:var(--display);font-weight:400;font-size:1.4rem;letter-spacing:.02em}
+.otd{position:relative;margin-top:8px}
+.otd h2{margin-top:40px}
+.otd .otd-ago{font-size:.72rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);margin:14px 0 -4px 2px}
+.otd .gig{border-color:#ffc24766;box-shadow:0 0 0 1px #ffc24722,0 12px 40px #ffc24714}

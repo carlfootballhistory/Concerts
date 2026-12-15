@@ -53,6 +53,15 @@ const first=PAST[PAST.length-1].date.slice(0,4);
 const R={
 home(){
   const bc=bandCounts();
+  const now=new Date(todayISO+"T12:00:00"), md=todayISO.slice(5);
+  const yearsAgo=g=>{const n=+todayISO.slice(0,4)-+g.date.slice(0,4);return n===1?"1 year ago":`${n} years ago`;};
+  const inRange=g=>{const s=g.date.slice(5),e=(g.end||g.date).slice(5);return s<=md&&md<=e;};
+  let otd=PAST.filter(g=>g.date.slice(0,4)<todayISO.slice(0,4)&&inRange(g)), otdTitle="On this day", otdNote="";
+  if(!otd.length){
+    const ann=PAST.filter(g=>g.date.slice(0,4)<todayISO.slice(0,4)).map(g=>{let d=new Date(todayISO.slice(0,4)+g.date.slice(4)+"T12:00:00");if(d<now)d.setFullYear(d.getFullYear()+1);return [g,Math.round((d-now)/864e5)];}).sort((a,b)=>a[1]-b[1]);
+    if(ann.length){const days=ann[0][1];otd=ann.filter(x=>x[1]===days).map(x=>x[0]);otdTitle="Next anniversary";otdNote=days===1?"tomorrow":`in ${days} days`;}
+  }
+  const otdHTML=otd.length?`<section class="otd"><h2>${otdTitle} <span class="count">${otdNote||new Date(todayISO+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long"})}</span></h2>${otd.map(g=>`<div class="otd-ago">${yearsAgo(g).replace(/^(\d+)/,"$1")}${otdNote?" on "+new Date(g.date+"T12:00:00").toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}):""}</div>`+gigHTML(g)).join("")}</section>`:"";
   $("app").innerHTML=`
   <div class="stats">
     <a class="stat" href="gigs.html"><b>${PAST.length}</b><small>Gigs</small></a>
@@ -61,6 +70,7 @@ home(){
     <a class="stat" href="venues.html"><b>${venueCounts().length}</b><small>Venues</small></a>
     <a class="stat" href="upcoming.html"><b>${UP.length}</b><small>Booked</small></a>
   </div>
+  ${otdHTML}
   ${UP.length?`<h2>Next up <a class="more" href="upcoming.html">All ${UP.length} →</a></h2>${UP.slice(0,3).map(g=>gigHTML(g,true)).join("")}`:""}
   <h2>Latest gigs <a class="more" href="gigs.html">All ${PAST.length} →</a></h2>${PAST.slice(0,5).map(g=>gigHTML(g)).join("")}
   <h2>Explore</h2>
