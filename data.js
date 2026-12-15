@@ -82,7 +82,7 @@ window.GIGS=[
 "id": "2027-04-16-orbital"
 },
 {
-"date": "2027-03-27",
+"date": "2027-04-24",
 "end": null,
 "event": null,
 "bands": [
@@ -90,7 +90,7 @@ window.GIGS=[
 ],
 "venue": "OVO Arena Wembley",
 "city": "London, England, United Kingdom",
-"id": "2027-03-27-ren"
+"id": "2027-04-24-ren"
 },
 {
 "date": "2027-02-27",
