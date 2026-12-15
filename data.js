@@ -1,5 +1,17 @@
 window.GIGS=[
 {
+"date": "2027-07-23",
+"end": null,
+"event": null,
+"bands": [
+"Popes Of Chillitown",
+"Save Ferris"
+],
+"venue": "Castle & Falcon",
+"city": "Birmingham, England, United Kingdom",
+"id": "2027-07-23-popes-of-chillitown"
+},
+{
 "date": "2027-05-30",
 "end": null,
 "event": "Slam Dunk Festival South 2027",
@@ -71,17 +83,6 @@ window.GIGS=[
 "id": "2027-05-21-weezer"
 },
 {
-"date": "2027-04-16",
-"end": null,
-"event": null,
-"bands": [
-"Orbital"
-],
-"venue": "Rock City",
-"city": "Nottingham, England, United Kingdom",
-"id": "2027-04-16-orbital"
-},
-{
 "date": "2027-04-24",
 "end": null,
 "event": null,
@@ -91,6 +92,17 @@ window.GIGS=[
 "venue": "OVO Arena Wembley",
 "city": "London, England, United Kingdom",
 "id": "2027-04-24-ren"
+},
+{
+"date": "2027-04-16",
+"end": null,
+"event": null,
+"bands": [
+"Orbital"
+],
+"venue": "Rock City",
+"city": "Nottingham, England, United Kingdom",
+"id": "2027-04-16-orbital"
 },
 {
 "date": "2027-02-27",

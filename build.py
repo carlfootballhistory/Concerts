@@ -30,7 +30,7 @@ for g in rows:
     h = tpl.replace('data-page="gig"', f'data-page="gig" data-id="{g["id"]}"')
     h = re.sub(r"<title>.*?</title>", f"<title>{title} · {g['date']} · Carl's Gigs</title>", h)
     h = h.replace("<h1></h1>", f"<h1>{title}</h1>")
-    h = re.sub(r'(href|src)="(?!https?:|#|\.\./)([^"]+)"', r'\1="../\2"', h)
+    h = re.sub(r'(href|src)="(?!https?:|#|/|\.\./)([^"]+)"', r'\1="../\2"', h)
     h = h.replace('href="../"', 'href="../../"')
     open(f"gig/{g['id']}.html", "w").write(bust(h).replace('<body', '<body data-root="../"', 1))
 for f in glob.glob("*.html"):
