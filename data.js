@@ -111,7 +111,8 @@ window.GIGS=[
 "end": null,
 "event": null,
 "bands": [
-"Mad Caddies"
+"Mad Caddies",
+"UK Fooz"
 ],
 "venue": "The Asylum",
 "city": "Birmingham, England, United Kingdom",
